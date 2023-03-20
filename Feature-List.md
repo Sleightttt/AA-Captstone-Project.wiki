@@ -28,6 +28,11 @@ Logged in users can edit and delete their own comments.
 
 All users can view the comments on a post
 
+#5. Followers
+Logged in user can follow and unfollow other users
+
+
+
 ## Future Features
 # 5. Likes
 Logged in users can like and unlike posts
