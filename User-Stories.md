@@ -73,3 +73,35 @@
   * When I'm on the `/images`, `/images/:id`, or `/users/:id/images` pages:
     * I can click "Delete" to permanently delete a Image I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
+## Comments
+
+### Create Comment
+
+* As a logged in user, I want to be able to post new comments.
+    * I can write and submit a new comment.
+      * So that I can share my thoughts and memes with my friends.
+
+### Viewing Comments
+
+* As a logged in _or_ logged out user, I want to be able to view a specific Image and its associated Image comments and Image Likes.
+  * When I'm on the `/images/:id` page:
+    * I can view the content of the Image, as well as the associated Image comments and Image likes.
+      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the Image comments.
+
+### Updating Comments
+
+* As a logged in user, I want to be able to edit my Comment by clicking an Edit button associated with the Image anywhere that Image appears.
+  * When I'm on the `/images`, `/images/:id`, or `/users/:id/images` pages:
+    * I can click "Edit" to make permanent changes to Images I have posted.
+      * So that I can fix any errors I make in my Images.
+
+### Deleting Comments
+
+* As a logged in user, I want to be able to delete my Comment by clicking a Delete button associated with the Image anywhere that Image appears.
+  * When I'm on the `/images`, `/images/:id`, or `/users/:id/images` pages:
+    * I can click "Delete" to permanently delete a Image I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
