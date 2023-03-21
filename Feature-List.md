@@ -28,18 +28,18 @@ Logged in users can edit and delete their own comments.
 
 All users can view the comments on a post
 
-#5. Followers
+# 5. Followers
 Logged in user can follow and unfollow other users
 
 
 
 ## Future Features
-# 5. Likes
+# 6. Likes
 Logged in users can like and unlike posts
 
 # Bonus Features
-# 6. AWS Implementation
+# 7. AWS Implementation
 When submitting a post, logged in users can upload image files of approved file extensions.
 
-# 7. Search
+# 8. Search
 Logged in users can search other user's profiles and view them.
