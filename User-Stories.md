@@ -71,8 +71,9 @@
 
 * As a logged in user, I want to be able to delete my Image by clicking a Delete button associated with the Image anywhere that Image appears.
   * When I'm on the `/images`, `/images/:id`, or `/users/:id/images` pages:
-    * I can click "Delete" to permanently delete a Image I have posted.
+    * I can click "Delete" to permanently delete a Image I have posted with a confirmation of deletion menu before deletion.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+     
 
 
 ## Comments
@@ -101,7 +102,7 @@
 
 * As a logged in user, I want to be able to delete my Comment by clicking a Delete button associated with the Image anywhere that Image appears.
   * When I'm on the `/images`, `/images/:id`, or `/users/:id/images` pages:
-    * I can click "Delete" to permanently delete a Image I have posted.
+    * I can click "Delete" to permanently delete a Image I have posted with a confirmation of deletion menu before deletion.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
