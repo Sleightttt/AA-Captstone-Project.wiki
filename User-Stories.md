@@ -36,7 +36,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying recent Images.
       * So that I can easily log out to keep my information secure.
 
 ## ImageSpace
@@ -52,7 +52,7 @@
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Images.
   * When I'm on the `/images` page:
-    * I can view the ten most recently posted FauxTweets.
+    * I can view the ten most recently posted Images.
       * So that I can read and interact with the thoughts and memes of my friends.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific Image and its associated Image comments and Image Likes.
