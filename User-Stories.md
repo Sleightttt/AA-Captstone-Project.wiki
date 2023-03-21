@@ -62,7 +62,7 @@
 
 ### Updating Image
 
-* As a logged in user, I want to be able to edit my Images by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to edit my Images by clicking an Edit button associated with the Image anywhere that Image appears.
   * When I'm on the `/images`, `/images/:id`, or `/users/:id/images` pages:
     * I can click "Edit" to make permanent changes to Images I have posted.
       * So that I can fix any errors I make in my Images.
